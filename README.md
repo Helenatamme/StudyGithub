@@ -18,5 +18,7 @@ See projekt õpetab mulle kuidas githubi kasutada
 
 3\. Tulemus käes.
 
+\## Piirangud
 
+Mind piirab preview pull request millest ma aru ei saa.
 
