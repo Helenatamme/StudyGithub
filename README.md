@@ -20,5 +20,5 @@ See projekt õpetab mulle kuidas githubi kasutada
 
 \## Piirangud
 
-Mind piirab preview pull request millest ma aru ei saa.
+Mind piirab preview pull request millest nüüd ma sain aru
 
